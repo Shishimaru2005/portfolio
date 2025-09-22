@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gowtham G V | Professional Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="#home" class="logo">Gowtham G V</a>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <canvas id="particle-canvas"></canvas> 
+        <div class="hero-content">
+            <h1>Hello, I'm Gowtham G V</h1>
+            <p>Passionate Engineering Fresher focused on building efficient, user-friendly web applications and growing skills in embedded systems.</p>
+            <a href="#projects" class="cta-button">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about" class="section scroll-reveal">
+        <h2>About Me</h2>
+        <p>Passionate Engineering Fresher with growing expertise in full-stack web development and embedded systems. I focus on building modern, efficient, and user-friendly web applications through continuous learning and hands-on practice.</p>
+    </section>
+
+    <section id="skills" class="section scroll-reveal">
+        <h2>My Skills & Expertise</h2>
+        <div class="skills-container"> 
+        
+            <div class="project-card">
+                <h3>Web Development (Front-End)</h3>
+                <p>HTML5, CSS3, JavaScript, React/Vue (list your specific frameworks), modern responsive design, and state management.</p>
+            </div>
+        
+            <div class="project-card">
+                <h3>Embedded Systems</h3>
+                <p>C, Microcontrollers (Arduino/STM32), firmware development, sensor integration, and real-time operating systems (RTOS).</p>
+            </div>
+        
+            <div class="project-card">
+                <h3>C Programming</h3>
+                <p>Proficient in foundational algorithms, data structures, memory management, and low-level system programming.</p>
+            </div>
+        
+            <div class="project-card">
+                <h3>Python</h3>
+                <p>Scripting, automation, data processing, and experience with libraries like NumPy, Pandas, and Python GUI development (PyQt6).</p>
+            </div>
+        
+            <div class="project-card">
+                <h3>PowerBI</h3>
+                <p>Creating interactive dashboards, data modeling (DAX), and transforming raw data into actionable business intelligence (BI) insights.</p>
+            </div>
+        
+            <div class="project-card">
+                <h3>Unity</h3>
+                <p>Familiarity with 3D asset integration, scene development, and basic development for augmented/virtual reality (AR/VR).</p>
+            </div>
+        
+        </div>
+    </section>
+    <section id="projects" class="section scroll-reveal">
+        <h2>My Key Projects</h2>
+        <div class="projects-container skills-container"> 
+            <div class="project-card">
+                <h3>DEEPFAKE DETECTION TECHNOLOGY (2024)</h3>
+                <p class="project-tagline">Leveraging AI & Computer Vision for Digital Forensics</p>
+                <p>Deepfake detection technology leverages advanced AI, machine learning, and computer vision to detect manipulated audio, video, or images. By identifying subtle inconsistencies and artifacts, it helps protect privacy, security, and public trust, while enabling real-time analysis and support for digital forensics.</p>
+                <a href="#" class="project-link">View Details & Code</a>
+            </div>
+            <div class="project-card">
+                <h3>ENTERPRISE VULNERABILITY ASSESSMENT TOOLKIT (2025)</h3>
+                <p class="project-tagline">Python-based Cybersecurity Risk Assessment Tool</p>
+                <p>Enterprise Vulnerability Assessment Toolkit (EVAT) is a Python-based security solution with a PyQt6 GUI that integrates modules for network scanning, vulnerability analysis, packet inspection, phishing detection, and threat intelligence. By simulating real-world attack scenarios and generating actionable security insights, it enhances risk assessment, supports digital forensics, and strengthens enterprise cybersecurity posture.</p>
+                <a href="#" class="project-link">View Details & Code</a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section id="contact" class="section scroll-reveal">
+        <h2>Contact</h2>
+        <div class="contact-form-container">
+            <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+                <input type="hidden" name="access_key" value="ce6333c3-ae0d-4d5a-b7a9-4feac0663284">
+
+                <div class="form-group">
+                    <label for="name">Name</label> 
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="_replyto" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <button type="submit" class="cta-button project-card contact-submit-button">Send Message</button>
+            </form>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
